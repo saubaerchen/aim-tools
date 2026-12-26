@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Aim tools for the team</title>
-<meta name="description" content="Six free aim and movement trainers for Valorant players, with downloads and simple setup steps.">
+<title>Top 3 aim trainers</title>
+<meta name="description" content="Our top 3 aim trainers for Valorant players, three more to try, and simple setup steps.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Ccircle cx='5' cy='5' r='5' fill='%231f3fff'/%3E%3Ccircle cx='5' cy='5' r='3.2' fill='%23e8372c'/%3E%3Ccircle cx='5' cy='5' r='1.6' fill='%23ffd02e'/%3E%3C/svg%3E">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#15171e);--alt:light-dark(#eef1ff,#1e212c);--ink:light-dark(#14120d,#f3f2ee);--dim:light-dark(#55534c,#b9b8b2);--line:light-dark(#cfd3e6,#3a3f50);--link:light-dark(#1f3fff,#9fb0ff);--btn:#1f3fff;--gold:#ffd02e}
@@ -12,7 +12,6 @@
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;overflow-x:clip}
 h1,h2{font-family:"Arial Black","Segoe UI Black",Impact,system-ui,sans-serif;font-weight:900;line-height:1.05;margin:0;letter-spacing:-.02em}
-h1{font-size:clamp(36px,5.6vw,64px)}
 h2{font-size:clamp(30px,4vw,44px)}
 h2 a{color:inherit;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px;text-decoration-color:var(--link)}
 h2 a:hover{color:var(--link)}
@@ -24,19 +23,22 @@ img{display:block;width:100%;height:auto}
 code{font:600 .95em Consolas,"Cascadia Mono",monospace;background:light-dark(#dfe4ff,#30364a);padding:2px 7px;border-radius:4px;overflow-wrap:anywhere}
 .band{padding:clamp(36px,5vw,72px) max(5vw,16px)}
 .in{max-width:1180px;margin:auto}
-header{background:var(--gold);color:#14120d;position:relative;overflow:hidden}
-header .in{position:relative;min-height:min(56vh,440px);display:flex;flex-direction:column;justify-content:center}
-header p{font-size:20px;max-width:32ch;margin:18px 0 26px}
-header svg{position:absolute;width:min(56vw,680px);right:-4vw;top:50%;transform:translateY(-50%)}
-nav{display:flex;flex-wrap:wrap;gap:10px;max-width:520px}
-nav a{background:#14120d;color:#fff;text-decoration:none;font-weight:600;padding:10px 16px;border-radius:6px;min-height:44px}
-nav a:hover{background:#1f3fff}
-.start{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px)}
 ul,ol{margin:0;padding-left:1.3em}
 li{margin-bottom:8px}
 li::marker{font-weight:700}
-section:nth-of-type(even){background:var(--alt)}
 .tool{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+h1{font-size:clamp(30px,4vw,44px)}
+.title{padding-block:28px 24px}
+h4{font-size:17px;margin:20px 0 8px}
+section:nth-of-type(odd){background:var(--alt)}
+.n{display:inline-grid;place-items:center;width:1.45em;height:1.45em;border-radius:50%;background:var(--gold);color:#14120d;font-size:.8em;vertical-align:.08em;margin-right:.2em}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,44px);margin-top:28px}
+.cards h3{font:900 26px/1.1 "Arial Black","Segoe UI Black",Impact,system-ui,sans-serif;margin:18px 0 12px}
+.cards h3 a{color:inherit;text-decoration-color:var(--link);text-underline-offset:5px}
+.cards .dl{font-size:24px;padding:18px 14px}
+.cards img{aspect-ratio:2/1;object-fit:cover}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(28px,5vw,72px);margin-top:28px}
+.warn{background:#ffd02e;color:#14120d;padding:14px 16px;border-radius:8px}
 .pics{display:grid;gap:14px}
 .pics>a{display:block;border-radius:8px;overflow:hidden;background:#14120d}
 figure{margin:0}
@@ -49,49 +51,40 @@ figcaption{font-size:14px;color:var(--dim);margin-top:8px}
 .fix{font-size:15px;margin:14px 0 0;color:var(--dim)}
 footer{background:#14120d;color:#f3f2ee;font-size:15px}
 footer a{color:var(--gold)}
-@media(max-width:820px){.start,.tool{grid-template-columns:minmax(0,1fr)}header .in{min-height:0;padding-bottom:min(54vw,300px)}header svg{width:min(120vw,620px);top:auto;bottom:0;right:50%;transform:translate(50%,68%)}nav{max-width:none}}
+@media(max-width:820px){.tool,.two,.cards{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header class="band">
-  <svg viewBox="0 0 200 200" aria-hidden="true">
-    <g stroke="#14120d" stroke-width=".5">
-      <circle cx="100" cy="100" r="99" fill="#fff"/><circle cx="100" cy="100" r="88" fill="#fff"/>
-      <circle cx="100" cy="100" r="77" fill="#14120d"/><circle cx="100" cy="100" r="66" fill="#14120d" stroke="#fff"/>
-      <circle cx="100" cy="100" r="55" fill="#1f3fff"/><circle cx="100" cy="100" r="44" fill="#1f3fff"/>
-      <circle cx="100" cy="100" r="33" fill="#e8372c"/><circle cx="100" cy="100" r="22" fill="#e8372c"/>
-      <circle cx="100" cy="100" r="11" fill="#ffd02e"/>
-    </g>
-    <g fill="#14120d" stroke="#fff" stroke-width=".9"><circle cx="97" cy="96" r="2.6"/><circle cx="104" cy="103" r="2.6"/><circle cx="94" cy="105" r="2.6"/><circle cx="111" cy="91" r="2.6"/><circle cx="84" cy="83" r="2.6"/></g>
-  </svg>
-  <div class="in">
-    <h1>Aim tools<br>for the team</h1>
-    <p>Six free trainers for aim, peeking and movement. Pick one, download it, follow the steps.</p>
-    <nav aria-label="Tools">
-      <a href="#openvaim">openVaim</a><a href="#valtrainer">ValTrainer</a><a href="#aimval">aimval</a><a href="#cavalaim">CA-VAL-AIM</a><a href="#strafelab">StrafeLab</a><a href="#valotrainer">VALOTRAINER</a>
-    </nav>
-  </div>
-</header>
 <main>
-<section class="band"><div class="in start">
+<div class="band title"><h1 class="in">Top 3 aim trainers</h1></div>
+<section class="band" id="valtrainer"><div class="in tool">
+  <figure class="pics">
+    <a href="https://raw.githubusercontent.com/idoraz1/ValTrainer/main/docs/images/drill-spray.png"><img loading="lazy" src="https://raw.githubusercontent.com/idoraz1/ValTrainer/main/docs/images/drill-spray.png" alt="ValTrainer: spray drill with a chart of your bullets"></a>
+    <a href="https://raw.githubusercontent.com/idoraz1/ValTrainer/main/docs/images/menu.png"><img loading="lazy" src="https://raw.githubusercontent.com/idoraz1/ValTrainer/main/docs/images/menu.png" alt="ValTrainer: main menu with drills and difficulty"></a>
+    <figcaption>Pictures from the <a href="https://github.com/idoraz1/ValTrainer">ValTrainer project page</a></figcaption>
+  </figure>
   <div>
-    <h3>Which one should I take?</h3>
-    <ul>
-      <li><b>Real map angles:</b> <a href="#openvaim">openVaim</a></li>
-      <li><b>Peeking and counter-strafing:</b> <a href="#valtrainer">ValTrainer</a></li>
-      <li><b>1v1 against a teammate:</b> <a href="#aimval">aimval</a></li>
-      <li><b>No install, just click:</b> <a href="#valotrainer">VALOTRAINER</a></li>
+    <h2><span class="n">1</span> <a href="https://github.com/idoraz1/ValTrainer" title="Open ValTrainer on GitHub">ValTrainer</a></h2>
+    <ul class="what">
+      <li>Drills for counter-strafing, jiggle peeks, jump peeks and peek duels</li>
+      <li>20 guns with recoil based on Valorant's own data</li>
+      <li>Shows where every bullet of your spray went</li>
+      <li>A coach tells you what to work on first</li>
+      <li>Loads your Valorant settings by itself</li>
     </ul>
-  </div>
-  <div>
-    <h3>Before you install</h3>
-    <ul>
-      <li>You need a Windows 10 or 11 PC, a mouse and a keyboard.</li>
-      <li>These are fan projects. Riot did not make or approve them.</li>
-      <li>Close Valorant before you start a trainer.</li>
-      <li>Windows may show a blue warning for small projects. Only continue if you got the file from this page. Not sure? Ask your coach first.</li>
-    </ul>
+    <a class="dl" data-repo="idoraz1/ValTrainer" href="https://github.com/idoraz1/ValTrainer/releases/download/v1.28.0/ValTrainer-1.28.0-Setup.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" aria-hidden="true"><path d="M12 2v13M5 9l7 7 7-7M3 21h18"/></svg>Download</a>
+    <p class="meta">ValTrainer for Windows, about 170 MB</p>
+    <h3>Instructions</h3>
+    <ol>
+      <li>Click the blue button and wait for the download.</li>
+      <li>Open your Downloads folder and double-click the <b>ValTrainer Setup</b> file.</li>
+      <li>Click through the installer and start ValTrainer.</li>
+      <li>Check that your sens and crosshair are shown on the right.</li>
+      <li>Choose a difficulty, choose a drill and play. Good first drill: <b>Counter-Strafe</b>.</li>
+    </ol>
+    <p class="fix"><b>Blocked by Windows?</b> <a href="#blocked">Here is what to do</a>.</p>
+    <p class="fix"><b>Black screen?</b> Open the Start menu and use "ValTrainer (safe graphics)".</p>
   </div>
 </div></section>
 
@@ -102,7 +95,7 @@ footer a{color:var(--gold)}
     <figcaption>Pictures from the <a href="https://github.com/unkwsr/open-aim">openVaim project page</a></figcaption>
   </figure>
   <div>
-    <h2><a href="https://github.com/unkwsr/open-aim" title="Open openVaim on GitHub">openVaim</a></h2>
+    <h2><span class="n">2</span> <a href="https://github.com/unkwsr/open-aim" title="Open openVaim on GitHub">openVaim</a></h2>
     <ul class="what">
       <li>Train on 12 Valorant maps against bots</li>
       <li>87 scenarios: pre-aim, site holds, retakes, anti-flash, tracking</li>
@@ -121,124 +114,7 @@ footer a{color:var(--gold)}
       <li>Open Settings and choose <b>Import from VALORANT</b>.</li>
       <li>Pick a map, pick a scenario and play.</li>
     </ol>
-  </div>
-</div></section>
-
-<section class="band" id="valtrainer"><div class="in tool">
-  <figure class="pics">
-    <a href="https://raw.githubusercontent.com/idoraz1/ValTrainer/main/docs/images/drill-spray.png"><img loading="lazy" src="https://raw.githubusercontent.com/idoraz1/ValTrainer/main/docs/images/drill-spray.png" alt="ValTrainer: spray drill with a chart of your bullets"></a>
-    <a href="https://raw.githubusercontent.com/idoraz1/ValTrainer/main/docs/images/menu.png"><img loading="lazy" src="https://raw.githubusercontent.com/idoraz1/ValTrainer/main/docs/images/menu.png" alt="ValTrainer: main menu with drills and difficulty"></a>
-    <figcaption>Pictures from the <a href="https://github.com/idoraz1/ValTrainer">ValTrainer project page</a></figcaption>
-  </figure>
-  <div>
-    <h2><a href="https://github.com/idoraz1/ValTrainer" title="Open ValTrainer on GitHub">ValTrainer</a></h2>
-    <ul class="what">
-      <li>Drills for counter-strafing, jiggle peeks, jump peeks and peek duels</li>
-      <li>20 guns with recoil based on Valorant's own data</li>
-      <li>Shows where every bullet of your spray went</li>
-      <li>A coach tells you what to work on first</li>
-      <li>Loads your Valorant settings by itself</li>
-    </ul>
-    <a class="dl" data-repo="idoraz1/ValTrainer" href="https://github.com/idoraz1/ValTrainer/releases/download/v1.28.0/ValTrainer-1.28.0-Setup.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" aria-hidden="true"><path d="M12 2v13M5 9l7 7 7-7M3 21h18"/></svg>Download</a>
-    <p class="meta">ValTrainer for Windows, about 170 MB</p>
-    <h3>Instructions</h3>
-    <ol>
-      <li>Click the blue button and wait for the download.</li>
-      <li>Open your Downloads folder and double-click the <b>ValTrainer Setup</b> file.</li>
-      <li>Blue Windows warning? Click <b>More info</b>, then <b>Run anyway</b>.</li>
-      <li>Click through the installer and start ValTrainer.</li>
-      <li>Check that your sens and crosshair are shown on the right.</li>
-      <li>Choose a difficulty, choose a drill and play. Good first drill: <b>Counter-Strafe</b>.</li>
-    </ol>
-    <p class="fix"><b>Black screen?</b> Open the Start menu and use "ValTrainer (safe graphics)".</p>
-  </div>
-</div></section>
-
-<section class="band" id="aimval"><div class="in tool">
-  <figure class="pics">
-    <a href="https://bambooz.dev/aimval/images/readme-haven-long-18.webp"><img loading="lazy" src="https://bambooz.dev/aimval/images/readme-haven-long-18.webp" alt="aimval: gameplay on a map"></a>
-    <a href="https://github.com/xBambooz/aimval"><img loading="lazy" src="https://opengraph.githubassets.com/1/xBambooz/aimval" alt="aimval: project description on GitHub"></a>
-    <figcaption>Pictures from the <a href="https://github.com/xBambooz/aimval">aimval project page</a></figcaption>
-  </figure>
-  <div>
-    <h2><a href="https://github.com/xBambooz/aimval" title="Open aimval on GitHub">aimval</a></h2>
-    <ul class="what">
-      <li>Play 1v1 duels online with a private room code</li>
-      <li>Public arena when nobody from the team is on</li>
-      <li>Duel bots from Iron to Radiant when you are alone</li>
-      <li>Built on openVaim, so movement works almost the same</li>
-      <li>Very new, so expect some bugs</li>
-    </ul>
-    <a class="dl" href="https://github.com/xBambooz/aimval/releases/latest/download/AimValSetup.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" aria-hidden="true"><path d="M12 2v13M5 9l7 7 7-7M3 21h18"/></svg>Download</a>
-    <p class="meta">aimval for Windows, small installer that then loads about 2.5 GB</p>
-    <h3>Instructions</h3>
-    <ol>
-      <li>Click the blue button and wait for the download.</li>
-      <li>Open your Downloads folder and double-click <b>AimValSetup.exe</b>.</li>
-      <li>Let it load the game files. This is about 2.5 GB.</li>
-      <li>Start AimVal and import your Valorant settings.</li>
-      <li>To duel a teammate, one of you hosts a private 1v1 and sends the room code to the other.</li>
-    </ol>
-  </div>
-</div></section>
-
-<section class="band" id="cavalaim"><div class="in tool">
-  <figure class="pics">
-    <a href="https://raw.githubusercontent.com/Pyromesis/CA-VAL-AIM/main/docs/screenshots/23-peekduel-4k.jpg"><img loading="lazy" src="https://raw.githubusercontent.com/Pyromesis/CA-VAL-AIM/main/docs/screenshots/23-peekduel-4k.jpg" alt="CA-VAL-AIM: peek duel drill"></a>
-    <a href="https://raw.githubusercontent.com/Pyromesis/CA-VAL-AIM/main/docs/screenshots/27-menu-4k.jpg"><img loading="lazy" src="https://raw.githubusercontent.com/Pyromesis/CA-VAL-AIM/main/docs/screenshots/27-menu-4k.jpg" alt="CA-VAL-AIM: menu with the drill library"></a>
-    <figcaption>Pictures from the <a href="https://github.com/Pyromesis/CA-VAL-AIM">CA-VAL-AIM project page</a></figcaption>
-  </figure>
-  <div>
-    <h2><a href="https://github.com/Pyromesis/CA-VAL-AIM" title="Open CA-VAL-AIM on GitHub">CA-VAL-AIM</a></h2>
-    <ul class="what">
-      <li>The biggest collection here: more than 400 drills</li>
-      <li>13 maps, plus aim, movement and utility training</li>
-      <li>Reaction games, with and without aiming</li>
-      <li>Watch your run again and see each mistake</li>
-      <li>Similar to ValTrainer, so you don't need both</li>
-    </ul>
-    <a class="dl" data-repo="Pyromesis/CA-VAL-AIM" href="https://github.com/Pyromesis/CA-VAL-AIM/releases/download/v2.21.6/CA-VAL-AIM-2.21.6-Setup.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" aria-hidden="true"><path d="M12 2v13M5 9l7 7 7-7M3 21h18"/></svg>Download</a>
-    <p class="meta">CA-VAL-AIM for Windows, about 680 MB (3.3 GB installed)</p>
-    <h3>Instructions</h3>
-    <ol>
-      <li>Click the blue button and wait for the download.</li>
-      <li>Open your Downloads folder and double-click the <b>CA-VAL-AIM Setup</b> file.</li>
-      <li>Windows asks for permission to install. Click <b>Yes</b>.</li>
-      <li>Click through the installer and start CA-VAL-AIM.</li>
-      <li>Choose English in Settings if it opens in Spanish.</li>
-      <li>Search for a drill, for example <b>Peek Duels</b>, and play.</li>
-    </ol>
-    <p class="fix"><b>Black screen?</b> Open the Start menu and use "CA-VAL-AIM (safe graphics)".</p>
-  </div>
-</div></section>
-
-<section class="band" id="strafelab"><div class="in tool">
-  <figure class="pics">
-    <a href="https://github.com/Shakan-77/strafelab"><img loading="lazy" src="https://opengraph.githubassets.com/1/Shakan-77/strafelab" alt="StrafeLab: project description on GitHub"></a>
-    <figcaption>This project has no screenshots. Picture: its <a href="https://github.com/Shakan-77/strafelab">GitHub description</a></figcaption>
-  </figure>
-  <div>
-    <h2><a href="https://github.com/Shakan-77/strafelab" title="Open StrafeLab on GitHub">StrafeLab</a></h2>
-    <ul class="what">
-      <li>All about movement: counter-strafes, silent jumps, air strafes</li>
-      <li>Times every stop you make</li>
-      <li>16 drills, including peek duels and angle holding</li>
-      <li>Runs in Chrome or Edge from your own PC</li>
-      <li>Needs a few more steps than the others</li>
-    </ul>
-    <a class="dl" href="https://github.com/Shakan-77/strafelab/archive/refs/heads/main.zip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" aria-hidden="true"><path d="M12 2v13M5 9l7 7 7-7M3 21h18"/></svg>Download</a>
-    <p class="meta">StrafeLab as a ZIP file, very small</p>
-    <h3>Instructions</h3>
-    <ol>
-      <li>Install Python from <a href="https://www.python.org/downloads/">python.org</a>. If you see a box called <b>Add to PATH</b>, tick it.</li>
-      <li>Click the blue button. Right-click the downloaded ZIP and choose <b>Extract All</b>.</li>
-      <li>Open the new folder until you see the file <b>server.py</b>.</li>
-      <li>Click into the address bar at the top of that window, type <code>cmd</code> and press Enter. A black window opens.</li>
-      <li>Type <code>python server.py --host 127.0.0.1</code> and press Enter. Keep the black window open.</li>
-      <li>Open Chrome or Edge and go to <code>http://localhost:8787</code>.</li>
-      <li>Finished? Close the black window.</li>
-    </ol>
-    <p class="fix"><b>"Python was not found"?</b> Type <code>py server.py --host 127.0.0.1</code> instead.</p>
+    <p class="fix"><b>Blocked by Windows?</b> <a href="#blocked">Here is what to do</a>.</p>
   </div>
 </div></section>
 
@@ -249,7 +125,7 @@ footer a{color:var(--gold)}
     <figcaption>Pictures from the <a href="https://github.com/Pratilectron/valotrainer">VALOTRAINER project page</a></figcaption>
   </figure>
   <div>
-    <h2><a href="https://github.com/Pratilectron/valotrainer" title="Open VALOTRAINER on GitHub">VALOTRAINER</a></h2>
+    <h2><span class="n">3</span> <a href="https://github.com/Pratilectron/valotrainer" title="Open VALOTRAINER on GitHub">VALOTRAINER</a></h2>
     <ul class="what">
       <li>Quick warm-up in the browser, nothing to install</li>
       <li>Four modes: gridshot, flicks, tracking and range bots</li>
@@ -266,6 +142,115 @@ footer a{color:var(--gold)}
       <li>Pick a mode and play.</li>
       <li>Press <b>Esc</b> to get your mouse back.</li>
     </ol>
+  </div>
+</div></section>
+
+<section class="band" id="more"><div class="in">
+  <h2>More trainers</h2>
+  <div class="cards">
+  <article id="aimval">
+    <figure class="pics"><a href="https://bambooz.dev/aimval/images/readme-haven-long-18.webp"><img loading="lazy" src="https://bambooz.dev/aimval/images/readme-haven-long-18.webp" alt="aimval: gameplay on a map"></a><figcaption>Picture from the <a href="https://github.com/xBambooz/aimval">aimval project page</a></figcaption></figure>
+    <h3><a href="https://github.com/xBambooz/aimval" title="Open aimval on GitHub">aimval</a></h3>
+    <ul class="what">
+      <li>Play 1v1 duels online with a private room code</li>
+      <li>Public arena when nobody from the team is on</li>
+      <li>Duel bots from Iron to Radiant when you are alone</li>
+      <li>Built on openVaim, so movement works almost the same</li>
+      <li>Very new, so expect some bugs</li>
+    </ul>
+    <a class="dl" href="https://github.com/xBambooz/aimval/releases/latest/download/AimValSetup.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" aria-hidden="true"><path d="M12 2v13M5 9l7 7 7-7M3 21h18"/></svg>Download</a>
+    <p class="meta">aimval for Windows, small installer that then loads about 2.5 GB</p>
+    <h4>Instructions</h4>
+    <ol>
+      <li>Click the blue button and wait for the download.</li>
+      <li>Open your Downloads folder and double-click <b>AimValSetup.exe</b>.</li>
+      <li>Let it load the game files. This is about 2.5 GB.</li>
+      <li>Start AimVal and import your Valorant settings.</li>
+      <li>To duel a teammate, one of you hosts a private 1v1 and sends the room code to the other.</li>
+    </ol>
+    <p class="fix"><b>Blocked by Windows?</b> <a href="#blocked">Here is what to do</a>.</p>
+  </article>
+  <article id="strafelab">
+    <figure class="pics"><a href="https://github.com/Shakan-77/strafelab"><img loading="lazy" src="https://opengraph.githubassets.com/1/Shakan-77/strafelab" alt="StrafeLab: project description on GitHub"></a><figcaption>This project has no screenshots. Picture: its <a href="https://github.com/Shakan-77/strafelab">GitHub description</a></figcaption></figure>
+    <h3><a href="https://github.com/Shakan-77/strafelab" title="Open StrafeLab on GitHub">StrafeLab</a></h3>
+    <ul class="what">
+      <li>All about movement: counter-strafes, silent jumps, air strafes</li>
+      <li>Times every stop you make</li>
+      <li>16 drills, including peek duels and angle holding</li>
+      <li>Runs in Chrome or Edge from your own PC</li>
+      <li>Needs a few more steps than the others</li>
+    </ul>
+    <a class="dl" href="https://github.com/Shakan-77/strafelab/archive/refs/heads/main.zip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" aria-hidden="true"><path d="M12 2v13M5 9l7 7 7-7M3 21h18"/></svg>Download</a>
+    <p class="meta">StrafeLab as a ZIP file, very small</p>
+    <h4>Instructions</h4>
+    <ol>
+      <li>Install Python from <a href="https://www.python.org/downloads/">python.org</a>. If you see a box called <b>Add to PATH</b>, tick it.</li>
+      <li>Click the blue button. Right-click the downloaded ZIP and choose <b>Extract All</b>.</li>
+      <li>Open the new folder until you see the file <b>server.py</b>.</li>
+      <li>Click into the address bar at the top of that window, type <code>cmd</code> and press Enter. A black window opens.</li>
+      <li>Type <code>python server.py --host 127.0.0.1</code> and press Enter. Keep the black window open.</li>
+      <li>Open Chrome or Edge and go to <code>http://localhost:8787</code>.</li>
+      <li>Finished? Close the black window.</li>
+    </ol>
+    <p class="fix"><b>"Python was not found"?</b> Type <code>py server.py --host 127.0.0.1</code> instead.</p>
+  </article>
+  <article id="cavalaim">
+    <figure class="pics"><a href="https://raw.githubusercontent.com/Pyromesis/CA-VAL-AIM/main/docs/screenshots/23-peekduel-4k.jpg"><img loading="lazy" src="https://raw.githubusercontent.com/Pyromesis/CA-VAL-AIM/main/docs/screenshots/23-peekduel-4k.jpg" alt="CA-VAL-AIM: peek duel drill"></a><figcaption>Picture from the <a href="https://github.com/Pyromesis/CA-VAL-AIM">CA-VAL-AIM project page</a></figcaption></figure>
+    <h3><a href="https://github.com/Pyromesis/CA-VAL-AIM" title="Open CA-VAL-AIM on GitHub">CA-VAL-AIM</a></h3>
+    <ul class="what">
+      <li>The biggest collection here: more than 400 drills</li>
+      <li>13 maps, plus aim, movement and utility training</li>
+      <li>Reaction games, with and without aiming</li>
+      <li>Watch your run again and see each mistake</li>
+      <li>Similar to ValTrainer, so you don't need both</li>
+    </ul>
+    <a class="dl" data-repo="Pyromesis/CA-VAL-AIM" href="https://github.com/Pyromesis/CA-VAL-AIM/releases/download/v2.21.6/CA-VAL-AIM-2.21.6-Setup.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" aria-hidden="true"><path d="M12 2v13M5 9l7 7 7-7M3 21h18"/></svg>Download</a>
+    <p class="meta">CA-VAL-AIM for Windows, about 680 MB (3.3 GB installed)</p>
+    <h4>Instructions</h4>
+    <ol>
+      <li>Click the blue button and wait for the download.</li>
+      <li>Open your Downloads folder and double-click the <b>CA-VAL-AIM Setup</b> file.</li>
+      <li>Windows asks for permission to install. Click <b>Yes</b>.</li>
+      <li>Click through the installer and start CA-VAL-AIM.</li>
+      <li>Choose English in Settings if it opens in Spanish.</li>
+      <li>Search for a drill, for example <b>Peek Duels</b>, and play.</li>
+    </ol>
+    <p class="fix"><b>Blocked by Windows?</b> <a href="#blocked">Here is what to do</a>.</p>
+    <p class="fix"><b>Black screen?</b> Open the Start menu and use "CA-VAL-AIM (safe graphics)".</p>
+  </article>
+  </div>
+</div></section>
+
+<section class="band" id="blocked"><div class="in">
+  <h2>Blocked by Windows?</h2>
+  <div class="two">
+    <div>
+      <h3>Blue window: "Windows protected your PC"</h3>
+      <p>This is normal for small projects that few people have downloaded.</p>
+      <ol>
+        <li>Check that you got the file from this page.</li>
+        <li>Click <b>More info</b>.</li>
+        <li>Click <b>Run anyway</b>.</li>
+      </ol>
+    </div>
+    <div>
+      <h3>Message: "Part of this app has been blocked"</h3>
+      <p>This is Smart App Control, a protection in Windows 11. It can't make an exception for one app.</p>
+      <p><b>Easiest fix:</b> leave it on and use <a href="#valotrainer">VALOTRAINER</a>. It runs in the browser.</p>
+      <h4>If you still want to use the blocked trainer</h4>
+      <p class="warn">Turning Smart App Control off makes your whole PC less protected, not just for the trainer. Is it a shared or family PC? Ask the owner first.</p>
+      <ol>
+        <li>Install all Windows updates first. On older versions you can't turn Smart App Control back on.</li>
+        <li>Open <b>Settings</b>, then <b>Privacy &amp; security</b>, then <b>Diagnostics &amp; feedback</b>. If optional diagnostic data is off, stop here: you may not be able to turn Smart App Control back on.</li>
+        <li>Open the Start menu, type <b>Windows Security</b> and press Enter.</li>
+        <li>Click <b>App &amp; browser control</b>, then <b>Smart App Control settings</b>.</li>
+        <li>Is it already <b>Off</b>? Then it is not the problem. Change nothing and ask your coach.</li>
+        <li>Choose <b>Off</b> and read the message. If it says you need to reinstall Windows to turn it on again, cancel and use VALOTRAINER.</li>
+        <li>Start the trainer again.</li>
+        <li>Finished training? Go back to the same page and choose <b>On</b>.</li>
+      </ol>
+      <p class="fix">Never turn off your antivirus for a trainer. More about it: <a href="https://support.microsoft.com/en-us/windows/smart-app-control-frequently-asked-questions-285ea03d-fa88-4d56-882e-6698afdb7003">Microsoft's Smart App Control page</a>.</p>
+    </div>
   </div>
 </div></section>
 </main>

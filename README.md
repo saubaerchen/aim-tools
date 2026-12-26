@@ -1,6 +1,6 @@
 # Aim tools
 
-A page for the team with six free aim and movement trainers: what each one does, a download button and simple setup steps.
+A page for the team: our top 3 aim trainers, three more to try, simple setup steps and help if Windows blocks one.
 
 - `index.html` is the whole site. Open it in a browser, no build step needed.
 - To put it online: repository **Settings > Pages**, choose the `main` branch and the root folder.
