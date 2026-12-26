@@ -27,7 +27,8 @@ ul,ol{margin:0;padding-left:1.3em}
 li{margin-bottom:8px}
 li::marker{font-weight:700}
 .tool{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
-h1{font-size:clamp(30px,4vw,44px)}
+h1{font-size:min(clamp(30px,4vw,44px),6.6vw)}
+h1 img{display:inline-block;height:1.75em;width:auto;margin:-.4em 0 -.4em .15em;vertical-align:middle}
 .title{padding-block:28px 24px}
 h4{font-size:17px;margin:20px 0 8px}
 section:nth-of-type(odd){background:var(--alt)}
@@ -57,7 +58,7 @@ footer a{color:var(--gold)}
 </head>
 <body>
 <main>
-<div class="band title"><h1 class="in">Top 3 aim trainers</h1></div>
+<div class="band title"><h1 class="in">Top 3 aim trainers <img src="thumbs-up.png" width="277" height="240" alt=""></h1></div>
 <section class="band" id="valtrainer"><div class="in tool">
   <figure class="pics">
     <a href="https://raw.githubusercontent.com/idoraz1/ValTrainer/main/docs/images/drill-spray.png"><img loading="lazy" src="https://raw.githubusercontent.com/idoraz1/ValTrainer/main/docs/images/drill-spray.png" alt="ValTrainer: spray drill with a chart of your bullets"></a>
